@@ -3,7 +3,7 @@ from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Proje ana klasörü
+
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 DATA_PATH = PROJECT_ROOT / "data" / "raw" / "balanced.csv"
@@ -11,10 +11,10 @@ REPORTS_PATH = PROJECT_ROOT / "reports"
 
 REPORTS_PATH.mkdir(parents=True, exist_ok=True)
 
-# Veriyi yükle
+
 df = pd.read_csv(DATA_PATH)
 
-# İncelenecek metin alanları
+
 text_columns = [
     "title",
     "company_profile",
@@ -23,11 +23,9 @@ text_columns = [
     "benefits",
 ]
 
-# Eksik değerleri analiz sırasında boş metin olarak ele al.
 for column in text_columns:
     df[column] = df[column].fillna("").astype(str)
 
-# Her ilanın açıklama uzunluğunu hesapla.
 df["description_length"] = df["description"].str.len()
 
 print("\n--- SINIFLARA GÖRE AÇIKLAMA UZUNLUĞU ---")
@@ -37,7 +35,6 @@ print(
     .agg(["count", "mean", "median", "min", "max"])
 )
 
-# Açıklama uzunluklarının karşılaştırılması
 plt.figure(figsize=(9, 5))
 
 for label, name in [(0, "Gerçek"), (1, "Sahte")]:
@@ -66,7 +63,6 @@ plt.savefig(
 
 plt.close()
 
-# Metin örneklerini incele
 print("\n--- GERÇEK İLAN ÖRNEKLERİ ---")
 
 print(
@@ -85,7 +81,6 @@ print(
     ].head(3).to_string(index=False)
 )
 
-# Metinlerde HTML kalıntılarını kontrol et
 print("\n--- HTML KALINTISI KONTROLÜ ---")
 
 for column in text_columns:

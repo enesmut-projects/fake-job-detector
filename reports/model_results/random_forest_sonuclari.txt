@@ -1,0 +1,54 @@
+
+RANDOM FOREST MODEL SONUCLARI
+
+Egitim ilan sayisi: 1385
+Test ilan sayisi: 347
+
+--------------------------------------------------
+TEMEL RANDOM FOREST
+--------------------------------------------------
+
+Accuracy: 0.9164
+Precision: 0.9337
+Recall: 0.8960
+F1-score: 0.9145
+ROC-AUC: 0.9668
+
+Egitim suresi: 0.2238 saniye
+
+--------------------------------------------------
+OPTIMIZE RANDOM FOREST
+--------------------------------------------------
+
+Accuracy: 0.9164
+Precision: 0.9444
+Recall: 0.8844
+F1-score: 0.9134
+ROC-AUC: 0.9675
+
+En iyi parametreler:
+{'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 5, 'n_estimators': 200}
+
+5 katli CV F1: 0.9161
+
+Optimizasyon suresi: 9.4831 saniye
+
+--------------------------------------------------
+HATA MATRISI
+--------------------------------------------------
+
+[[165   9]
+ [ 20 153]]
+
+--------------------------------------------------
+MODEL KARSILASTIRMASI
+--------------------------------------------------
+
+   Metrik  Temel_Random_Forest  Optimize_Random_Forest    Fark
+ Accuracy               0.9164                  0.9164  0.0000
+Precision               0.9337                  0.9444  0.0107
+   Recall               0.8960                  0.8844 -0.0116
+ F1-score               0.9145                  0.9134 -0.0010
+  ROC-AUC               0.9668                  0.9675  0.0007
+
+--------------------------------------------------
