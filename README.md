@@ -15,7 +15,7 @@ Doğal Dil İşleme (NLP) ve Makine Öğrenmesi yöntemleri kullanarak iş ilanl
 - **Doğal Dil İşleme (NLP) & Makine Öğrenmesi:** Scikit-learn (TF-IDF Vectorizer, Logistic Regression, Naive Bayes, Random Forest)
 - **Model Kayıt & Serileştirme:** Joblib
 - **Veri Görselleştirme:** Matplotlib, Seaborn
-- **Web / Arayüz:** Streamlit *(veya Flask — `app.py` içinde hangisini kullandıysanız onu bırakın)*
+- **Web / Arayüz:** Streamlit 
 - **Test:** Pytest
   
 
