@@ -8,6 +8,16 @@ Doğal Dil İşleme (NLP) ve Makine Öğrenmesi yöntemleri kullanarak iş ilanl
 Çevrimiçi iş platformlarında artan sahte ilanlar, iş arayanların kişisel verilerinin çalınmasına veya maddi kayıplar yaşamasına yol açmaktadır. Bu proje, iş ilanı metinlerindeki dil örüntülerini, eksik alanları ve ayırt edici kelimeleri analiz ederek kullanıcıya anlık olarak ilanın güvenilirlik durumunu ve olasılık skorunu sunmayı amaçlar.
 
 ---
+## 🛠️ Kullanılan Teknolojiler ve Kütüphaneler
+
+- **Programlama Dili:** Python 3
+- **Veri Analizi ve İşleme:** Pandas, NumPy
+- **Doğal Dil İşleme (NLP) & Makine Öğrenmesi:** Scikit-learn (TF-IDF Vectorizer, Logistic Regression, Naive Bayes, Random Forest)
+- **Model Kayıt & Serileştirme:** Joblib
+- **Veri Görselleştirme:** Matplotlib, Seaborn
+- **Web / Arayüz:** Streamlit *(veya Flask — `app.py` içinde hangisini kullandıysanız onu bırakın)*
+- **Test:** Pytest
+  
 
 ## 📂 Proje Klasör Yapısı
 
