@@ -2,6 +2,9 @@
 
 Doğal Dil İşleme (NLP) ve Makine Öğrenmesi yöntemleri kullanarak iş ilanlarının **gerçek** mi yoksa **sahte (dolandırıcılık amaçlı)** mı olduğunu tahmin eden uçtan uca bir veri bilimi ve web uygulaması projesidir.
 
+## 🌐 Canlı Uygulama (Demo)
+Uygulamayı doğrudan tarayıcı üzerinden test etmek için: https://fake--job--detector.streamlit.app/
+
 ---
 
 ## 🎯 Projenin Amacı
